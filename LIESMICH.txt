@@ -1,6 +1,7 @@
-SCANNIE HAND / SCANNIE HEADLINE  (OpenType, .otf)  Version 1.3
+SCANNIE HAND / SCANNIE HEADLINE  (OpenType, .otf)  Version 1.31
 
-Copyright © 2027 Hans-Peter Banitz. Kostenlos verwendbar, die Schriftdateien dürfen nicht verändert werden.
+Copyright © 2027 Hans-Peter Banitz. Kostenlos, aber nur für private Nutzung.
+Die Schriftdateien dürfen nicht verändert werden.
 Die genauen Bedingungen stehen in LIZENZ.txt. https://scannies-handschrift.de
 
 Grundlage sind die 1200-dpi-Scans des Notizbuchs. Version 1.0 enthielt nur Originalzeichen.
@@ -9,7 +10,7 @@ Version 1.2 hat neue Schnittnamen, Version 1.3 den Lizenzhinweis und Webfonts (O
 Die Zeichen sind seit 1.1 unverändert.
 Die reine Originalfassung liegt im Unterordner "Version 1.0 nur Originalzeichen". Sie heißt im Schriftmenü
 "Scannie Hand Original" und "Scannie Headline Original" und kann neben der vollständigen Fassung installiert sein.
-Wer schon eine ältere Version installiert hat: zuerst diese Schriften entfernen, dann Version 1.3 installieren.
+Wer schon eine ältere Version installiert hat: zuerst diese Schriften entfernen, dann Version 1.31 installieren.
 
 
 SCHNITTE

@@ -20,6 +20,6 @@ In `fonts/original` liegt eine Fassung, die nur Zeichen aus dem Notizbuch enthä
 
 ## Lizenz
 
-© 2027 Hans-Peter Banitz. Kostenlos verwendbar, privat und geschäftlich. Die Schriftdateien dürfen unverändert weitergegeben, aber nicht verändert und nicht verkauft werden. Es gilt [LIZENZ.txt](LIZENZ.txt).
+© 2027 Hans-Peter Banitz. Kostenlos, **nur für private Nutzung**. Geschäftliche Nutzung ist nicht erlaubt. Die Schriftdateien dürfen unverändert weitergegeben, aber nicht verändert und nicht verkauft werden. Es gilt [LIZENZ.txt](LIZENZ.txt).
 
 Die Webseite verwendet zusätzlich die Schrift Hanken Grotesk unter der [SIL Open Font License](docs/fonts/hanken-grotesk-OFL.txt).
