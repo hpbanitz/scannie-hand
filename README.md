@@ -1,0 +1,25 @@
+# Scannie Hand und Scannie Headline
+
+Zwei Schriften aus dem Notizbuch eines Freundes, der nicht mehr lebt. Scannie war sein Spitzname. Die Schriften sind eine kleine Erinnerung an ihn.
+
+![NOVEMBER, mit Stift umrandet und grün ausgemalt](docs/bilder/november.jpg)
+
+Webseite: https://scannies-handschrift.de
+
+## Herunterladen
+
+- [Scannie-Fonts.zip](downloads/Scannie-Fonts.zip): alle Schnitte als OpenType, dazu Webfonts, Musterblatt, Anleitung und Lizenz
+- [Scannie-Webfonts.zip](downloads/Scannie-Webfonts.zip): nur die Webfonts (WOFF2) mit CSS-Datei
+
+| Schrift | Schnitte |
+|---|---|
+| Scannie Hand | Zart, Mager (Grundschnitt), Halbfett |
+| Scannie Headline | Licht (Kontur), Fläche, Farbig |
+
+In `fonts/original` liegt eine Fassung, die nur Zeichen aus dem Notizbuch enthält. In allen anderen Dateien sind fehlende Zeichen aus seinen Strichen ergänzt. Welche das sind und wie man die Alternativzeichen einschaltet, steht in [LIESMICH.txt](LIESMICH.txt).
+
+## Lizenz
+
+© 2027 Hans-Peter Banitz. Kostenlos verwendbar, privat und geschäftlich. Die Schriftdateien dürfen unverändert weitergegeben, aber nicht verändert und nicht verkauft werden. Es gilt [LIZENZ.txt](LIZENZ.txt).
+
+Die Webseite verwendet zusätzlich die Schrift Hanken Grotesk unter der [SIL Open Font License](docs/fonts/hanken-grotesk-OFL.txt).

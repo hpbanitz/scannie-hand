@@ -1,0 +1,31 @@
+LIZENZ FÜR SCANNIE HAND UND SCANNIE HEADLINE
+
+Copyright © 2027 Hans-Peter Banitz. Alle Rechte vorbehalten, soweit hier nichts anderes steht.
+https://scannies-handschrift.de
+
+Die Schriften entstanden aus dem handgeschriebenen Notizbuch eines verstorbenen Freundes.
+Sie sind eine kleine Erinnerung an ihn.
+
+ERLAUBT, kostenlos, privat und geschäftlich
+- die Schriften installieren und für eigene Gestaltungen verwenden: Druck, Bild, Film, Logos, Produkte, Webseiten
+- die mitgelieferten Webfonts (WOFF2) in Webseiten und Apps einbinden
+- die Schriften in PDF und andere Dokumente einbetten
+- gesetzten Text in Pfade umwandeln und in der eigenen Gestaltung weiterbearbeiten
+- die Schriftdateien unverändert und kostenlos weitergeben, wenn diese Lizenz beiliegt
+
+NICHT ERLAUBT
+- die Schriftdateien verändern, umbenennen oder andere Schriften daraus ableiten
+- die Schriftdateien verkaufen
+
+Die Schriften werden ohne Gewährleistung bereitgestellt. Die gesetzliche Haftung für Vorsatz und grobe
+Fahrlässigkeit bleibt unberührt. Maßgeblich ist der deutsche Text.
+
+
+LICENCE (English summary)
+
+Copyright © 2027 Hans-Peter Banitz.
+Free for private and commercial use, including web embedding with the supplied WOFF2 files, and embedding in
+documents. Text set in the fonts may be converted to outlines and edited as part of your own design.
+You may pass the font files on unchanged and free of charge together with this licence.
+You may not modify or rename the font files, derive other fonts from them, or sell them.
+Provided without warranty. The German text prevails.

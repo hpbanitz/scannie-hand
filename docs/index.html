@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Scannies Handschrift</title>
+<meta name="claude:search" content="Schriftseite für Scannie Hand und Scannie Headline, zwei Schriften aus einem handgeschriebenen Notizbuch. Man kann eigenen Text ausprobieren, alle Schnitte ansehen und die Fonts herunterladen. Papierweiß, Tintenblau und Markergrün, mit Ausschnitten aus dem Notizbuch.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Zwei Schriften aus dem Notizbuch eines Freundes. Kostenlos zum Herunterladen, auch als Webfonts.">
+<style>
+@font-face{font-family:"Scannie Hand";font-weight:300;src:url(fonts/ScannieHand-Zart.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Scannie Hand";font-weight:400;src:url(fonts/ScannieHand-Mager.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Scannie Hand";font-weight:700;src:url(fonts/ScannieHand-Halbfett.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Scannie Headline Licht";src:url(fonts/ScannieHeadline-Licht.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Scannie Headline Fläche";src:url(fonts/ScannieHeadline-Flaeche.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Scannie Headline Farbig";src:url(fonts/ScannieHeadline-Farbig.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Hanken;font-weight:100 900;src:url(fonts/hanken-grotesk.woff2) format("woff2");font-display:swap}
+:root{--papier:#fefef8;--tinte:#1c2947;--marker:#a6f0b4;--tief:#1d6b4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:var(--papier);color:var(--tinte);font:17px/1.55 Hanken,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--tief);outline-offset:3px}
+p{max-width:62ch;margin:0 0 1em}
+h1,h2{font-family:"Scannie Hand",cursive;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(50px,6.5vw,96px)}
+h2{font-size:clamp(38px,4.6vw,60px);margin-bottom:.5em}
+h3{font-size:17px;font-weight:650;margin:0 0 .3em}
+.band{padding:clamp(48px,7vw,104px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.gruen{background:var(--marker)}
+.dunkel{background:var(--tinte);color:var(--papier)}
+.zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px)}
+
+.auf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:min(760px,92vh)}
+.auf>div{padding:28px max(5vw,20px) 48px;display:flex;flex-direction:column}
+.auf nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:auto}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.auf h1{margin:56px 0 28px}
+.auf p{font-size:19px}
+.auf .bild{background:url(bilder/schreibtest.jpg) 0 0/cover;min-height:340px}
+.knopf{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;background:var(--tinte);color:var(--papier);text-decoration:none;font-weight:600;border-radius:4px}
+.knopf:hover{background:var(--tief)}
+.reihe{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+
+.test textarea{display:block;width:100%;height:3.4em;min-height:3em;border:0;border-bottom:3px solid var(--tinte);background:none;color:inherit;font:400 64px/1.25 "Scannie Hand",cursive;padding:0 0 12px;resize:vertical;margin-bottom:22px;border-radius:0}
+.regler{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center}
+.regler label{display:flex;gap:10px;align-items:center;min-height:44px}
+select{font:inherit;color:inherit;background:var(--papier);border:2px solid var(--tinte);border-radius:4px;min-height:44px;padding:4px 10px}
+input[type=range]{accent-color:var(--tinte);width:min(220px,48vw);height:44px}
+input[type=checkbox]{accent-color:var(--tinte);width:22px;height:22px}
+
+.schnitt{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 28px;align-items:baseline;padding:18px 0;border-top:1px solid #1c294733}
+.schnitt b{font-weight:600}
+.schnitt span{font-size:clamp(34px,5.4vw,70px);line-height:1.2;overflow-wrap:anywhere}
+.lagen{display:grid}.lagen>*{grid-area:1/1}
+
+.paar{display:grid;gap:18px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));align-items:center}
+figure{margin:0}figcaption{margin-top:10px;font-size:15px}
+.paar img{width:100%;mix-blend-mode:multiply}
+#var{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 72px}.varianten{display:flex;justify-content:space-between;font:400 clamp(48px,6.4vw,84px)/1.5 "Scannie Hand",cursive}
+.welle{font:400 clamp(30px,4vw,48px)/1.35 "Scannie Hand",cursive;max-width:none}
+pre{overflow-x:auto;background:#1c294710;padding:18px;border-radius:4px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;margin:0 0 14px}
+ul{margin:0;padding-left:1.2em}li{margin-bottom:.45em}
+button{font:600 16px Hanken,system-ui,sans-serif;color:inherit;background:none;border:2px solid currentColor;border-radius:4px;min-height:44px;padding:6px 18px;cursor:pointer}
+footer{font-size:16px}
+@media(max-width:800px){.auf{grid-template-columns:1fr;min-height:0}.auf>div{padding-bottom:36px}.auf .bild{aspect-ratio:1.3;min-height:0}.schnitt{grid-template-columns:1fr}.test textarea{height:4.6em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="auf">
+ <div>
+  <nav aria-label="Seite"><a href="#schriften">Schriften</a><a href="#notizbuch">Notizbuch</a><a href="#download">Download</a><a href="#lizenz">Lizenz</a></nav>
+  <h1>Scannies Handschrift</h1>
+  <p>Scannie war der Spitzname eines Freundes, der nicht mehr lebt. Diese Schrift stammt aus seinem Notizbuch und ist eine kleine Erinnerung an ihn.</p>
+  <p>Du kannst sie kostenlos herunterladen und damit schreiben.</p>
+  <div class="reihe"><a class="knopf" href="#download">Zum Download</a></div>
+ </div>
+ <div class="bild" role="img" aria-label="Ausschnitt aus dem Notizbuch: mehrmals derselbe Schreibtest in blauer Tinte, Stanleys Expeditionszug quer durch Afrika wird von jedem bewundert, dazu jeweils eine Uhrzeit"></div>
+</header>
+
+<section class="band gruen test" id="probieren"><div class="in">
+ <h2><label for="text">Schreib etwas</label></h2>
+ <textarea id="text" spellcheck="false">Der Kaffee ist fertig, kommst du rüber?</textarea>
+ <div class="regler">
+  <label>Schnitt <select id="schnitt"></select></label>
+  <label>Größe <input type="range" id="gr" min="24" max="140" value="64"></label>
+  <label><input type="checkbox" id="calt" checked> Buchstaben abwechseln</label>
+ </div>
+</div></section>
+
+<section class="band" id="schriften"><div class="in">
+ <h2>Zwei Schriften, sechs Schnitte</h2>
+ <p>Scannie Hand ist die Alltagsschrift aus den Notizen. Scannie Headline kommt von den Monatsüberschriften, die er mit dem Stift umrandet und mit grünem Marker gefüllt hat.</p>
+ <div id="liste"></div>
+</div></section>
+
+<section class="band dunkel"><div class="in">
+ <h2>Kein Buchstabe gleicht dem anderen</h2>
+ <p>Von den meisten Buchstaben gibt es mehrere Fassungen, so wie sie im Notizbuch stehen. Beim Schreiben wechseln sie sich von selbst ab.</p>
+ <div id="var"></div>
+</div></section>
+
+<section class="band" id="notizbuch"><div class="in">
+ <h2>Aus dem Notizbuch</h2>
+ <p>Ein gepunktetes Notizbuch aus den Jahren 2018 bis 2020. Viele Monate bekamen eine eigene Überschrift.</p>
+ <div class="paar">
+  <figure><img src="bilder/november.jpg" width="1800" height="309" alt="NOVEMBER, mit Stift umrandet und grün ausgemalt"></figure>
+  <figure><img src="bilder/dezember.jpg" width="1800" height="346" alt="DEZEMBER 2018, mit Stift umrandet und grün ausgemalt"></figure>
+  <figure><img src="bilder/2019.jpg" width="1800" height="656" alt="2019 in grünem Marker mit Stiftkontur"></figure>
+  <figure><img src="bilder/april.jpg" width="1800" height="464" alt="APRIL 2019 in grünem Marker mit Stiftkontur"></figure>
+  <figure><img src="bilder/2020.jpg" width="1800" height="591" alt="2020 in hellgrünem Marker mit Stiftkontur"></figure>
+  <figure><img src="bilder/spirale.jpg" width="1800" height="1220" alt="Eine mit dem Stift gezeichnete Spirale"></figure>
+ </div>
+ <p style="margin-top:40px">Die Buchstaben sind einzeln aus den Seiten übernommen. Was im Notizbuch nicht vorkam, etwa einige Sonderzeichen und ein Teil der Großbuchstaben für die Headline, ist aus seinen Strichen ergänzt. Wer nur die Originalzeichen möchte, findet sie als eigene Fassung auf GitHub.</p>
+</div></section>
+
+<section class="band gruen" id="download"><div class="in">
+ <h2>Herunterladen</h2>
+ <div class="zwei">
+  <div><h3>Für den Computer</h3><p>Alle sechs Schnitte als OpenType (.otf), dazu Webfonts, Musterblatt, Anleitung und Lizenz.</p><p><a class="knopf" href="https://github.com/hpbanitz/scannie-hand/raw/main/downloads/Scannie-Fonts.zip">Schriften herunterladen</a></p><p>ZIP, 4,6 MB. Die Anleitung erklärt InDesign, Illustrator, Affinity, CorelDRAW, Inkscape und Word.</p></div>
+  <div><h3>Für Webseiten</h3><p>Dieselben Schnitte als WOFF2 mit fertiger CSS-Datei. Bitte vom eigenen Server laden.</p><p><a class="knopf" href="https://github.com/hpbanitz/scannie-hand/raw/main/downloads/Scannie-Webfonts.zip">Webfonts herunterladen</a></p><p>ZIP, 1,0 MB. Alle Dateien liegen auch <a href="https://github.com/hpbanitz/scannie-hand">einzeln auf GitHub</a>.</p></div>
+ </div>
+ <h3 style="margin-top:28px">Einbinden</h3>
+ <pre id="css">&lt;link rel="stylesheet" href="scannie.css"&gt;
+
+h1 { font-family: "Scannie Hand", cursive; font-weight: 700; }
+h2 { font-family: "Scannie Headline Farbig", cursive; }</pre>
+ <button id="kopie">Kopieren</button>
+</div></section>
+
+<section class="band" id="lizenz"><div class="in">
+ <h2>Was du damit darfst</h2>
+ <div class="zwei">
+  <div><h3>Erlaubt, privat und geschäftlich</h3><ul><li>Drucksachen, Logos, Produkte, Filme und Webseiten damit gestalten</li><li>In PDF, Webseiten und Apps einbetten</li><li>Gesetzten Text in Pfade umwandeln und in der eigenen Gestaltung weiterbearbeiten</li><li>Die Dateien unverändert und kostenlos weitergeben, zusammen mit der Lizenz</li></ul></div>
+  <div><h3>Nicht erlaubt</h3><ul><li>Die Schriftdateien verändern oder umbenennen</li><li>Andere Schriften daraus ableiten</li><li>Die Schriftdateien verkaufen</li></ul><p style="margin-top:1em">Es gilt der <a href="https://github.com/hpbanitz/scannie-hand/blob/main/LIZENZ.txt">vollständige Lizenztext</a>.</p></div>
+ </div>
+</div></section>
+
+<footer class="band dunkel"><div class="in zwei">
+ <p>© 2027 Hans-Peter Banitz</p>
+ <p>Diese Seite setzt keine Cookies, zählt keine Besuche und lädt nichts von fremden Servern.</p>
+</div></footer>
+<script>{
+const $=i=>document.getElementById(i),H='"Scannie Hand",cursive',K=s=>`"Scannie Headline ${s}","Scannie Hand",cursive`;
+const S=[['Hand Zart',H,300,'Morgen früh noch Brötchen holen'],['Hand Mager',H,400,'Morgen früh noch Brötchen holen'],['Hand Halbfett',H,700,'Morgen früh noch Brötchen holen'],['Headline Farbig',K('Farbig'),400,'SOMMER 2027'],['Headline Licht',K('Licht'),400,'SOMMER 2027'],['Headline Fläche',K('Fläche'),400,'SOMMER 2027']];
+const el=(t,x,css)=>{const e=document.createElement(t);if(x)e.textContent=x;if(css)e.style.cssText=css;return e};
+S.forEach((s,i)=>{const r=el('div');r.className='schnitt';const p=el('span',s[3]);p.style.fontFamily=s[1];p.style.fontWeight=s[2];if(i==5)p.style.color='#5fd584';if(i>2)p.style.fontSize='clamp(46px,8vw,104px)';r.append(el('b',s[0]),p);$('liste').append(r);$('schnitt').append(new Option(s[0],i))});
+$('schnitt').value=1;
+const set=()=>{const s=S[$('schnitt').value],t=$('text').style;t.fontFamily=s[1];t.fontWeight=s[2];t.fontSize=$('gr').value+'px';t.fontFeatureSettings=$('calt').checked?'"calt" 1':'"calt" 0,"liga" 0'};
+['schnitt','gr','calt'].forEach(i=>$(i).addEventListener('input',set));if(innerWidth<600)$('gr').value=44;set();
+for(const c of ['a','g','k','e','S','M']){const r=el('div');r.className='varianten';for(let n=0;n<6;n++)r.append(el('span',c,`font-feature-settings:"calt" 0${n?`,"ss0${n}" 1`:''}`));$('var').append(r)}
+$('kopie').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('css').textContent);b.textContent='Kopiert'}catch{getSelection().selectAllChildren($('css'));b.textContent='Markiert, jetzt kopieren'}setTimeout(()=>b.textContent='Kopieren',2500)};
+}</script>
+</body></html>

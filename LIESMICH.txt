@@ -1,0 +1,106 @@
+SCANNIE HAND / SCANNIE HEADLINE  (OpenType, .otf)  Version 1.3
+
+Copyright © 2027 Hans-Peter Banitz. Kostenlos verwendbar, die Schriftdateien dürfen nicht verändert werden.
+Die genauen Bedingungen stehen in LIZENZ.txt. https://scannies-handschrift.de
+
+Grundlage sind die 1200-dpi-Scans des Notizbuchs. Version 1.0 enthielt nur Originalzeichen.
+In Version 1.1 sind die fehlenden Zeichen ergänzt, ausschließlich aus Formen derselben Handschrift.
+Version 1.2 hat neue Schnittnamen, Version 1.3 den Lizenzhinweis und Webfonts (Ordner "Webfonts").
+Die Zeichen sind seit 1.1 unverändert.
+Die reine Originalfassung liegt im Unterordner "Version 1.0 nur Originalzeichen". Sie heißt im Schriftmenü
+"Scannie Hand Original" und "Scannie Headline Original" und kann neben der vollständigen Fassung installiert sein.
+Wer schon eine ältere Version installiert hat: zuerst diese Schriften entfernen, dann Version 1.3 installieren.
+
+
+SCHNITTE
+
+Die Strichstärken sind nach dem Vorbild der Typoart-Schriften benannt: zart, mager, halbfett.
+"Mager" ist dort der normale Grundschnitt, nicht ein besonders dünner.
+
+Scannie Hand Zart       (bisher Fein)
+Scannie Hand Mager      (bisher Regular)  Grundschnitt
+Scannie Hand Halbfett   (bisher Bold)     Zeichen, die im Original im Verhältnis zu ihrer Größe am dicksten
+                                          geschrieben sind. Der Fett-Knopf in Word schaltet von Mager auf Halbfett.
+
+Scannie Headline Licht    (bisher Kontur)  nur die Stiftkontur
+Scannie Headline Fläche   (wie bisher)     nur die Markerfläche, zum Unterlegen in eigener Farbe (gleiche Laufweite)
+Scannie Headline Farbig   (bisher Farbe)   Kontur und Fläche zusammen als Farbfont (COLR)
+  Nicht jedes Programm zeigt Farbfonts farbig an. Dann Licht deckungsgleich über Fläche legen.
+
+
+ALTERNATIVZEICHEN: WAS DIE KÜRZEL BEDEUTEN
+
+Jede OpenType-Funktion hat einen technischen Namen aus vier Zeichen.
+calt  contextual alternates   Kontextbedingte Varianten: wechselt beim Tippen automatisch zwischen den
+                              Alternativzeichen, damit gleiche Buchstaben nebeneinander verschieden aussehen.
+ss01  stylistic set 1 ...     Formatsätze: schaltet den ganzen markierten Text auf die 1., 2., 3. ... Alternative.
+                              Scannie Hand: ss01 bis ss05. Scannie Headline: ss01 bis ss07 und ss10.
+salt  stylistic alternates    Formatvarianten: Auswahl der Alternativen für ein einzelnes Zeichen.
+aalt  access all alternates   Alle Alternativen eines Zeichens, z. B. im Glyphen-Fenster.
+liga  standard ligatures      Standardligaturen: ck, ch, de, ge, te, tt (im Original verbunden geschrieben).
+dlig  discretionary ligatures Bedingte Ligaturen: er, re.
+kern  kerning                 Abstandsausgleich. In Adobe-Programmen Kerning auf "Metrisch" stellen.
+
+Wichtig: Der automatische Wechsel (calt) und die Formatsätze sind zwei verschiedene Wege.
+Für normalen Text calt einschalten und die Formatsätze auslassen.
+
+
+SO WIRD DER AUTOMATISCHE WECHSEL AKTIVIERT
+
+Die Menünamen können je nach Programmversion leicht abweichen.
+
+InDesign
+  Text markieren > Zeichenbedienfeld > Bedienfeldmenü (rechts oben) > OpenType > Kontextbedingte Variante.
+  Formatsätze stehen im selben Menü. Einzelne Zeichen: Schrift > Glyphen.
+  Dauerhaft: im Absatz- oder Zeichenformat unter "OpenType-Funktionen".
+
+Illustrator
+  Fenster > Schrift > OpenType > Symbol "Kontextbedingte Varianten".
+  Formatsätze im selben Bedienfeld. Einzelne Zeichen: Schrift > Glyphen.
+
+Word (Windows und Mac)
+  Text markieren > Dialog Schriftart > Reiter "Erweitert" > OpenType-Features > "Kontextvarianten verwenden".
+  Dort auch: Ligaturen "Nur Standard", Stil-Sets 1 bis 20, "Unterschneidung für Schriftarten" einschalten.
+  In Word ist das normalerweise ausgeschaltet.
+
+CorelDRAW
+  Geht. Text markieren > Fenster > Inspektoren > Eigenschaften (ältere Versionen: Andockfenster
+  Objekteigenschaften) > Schaltfläche Zeichen > im Bereich Zeichen die OpenType-Schaltfläche für
+  kontextbedingte Varianten (englisch "Contextual alternates").
+  Stilsätze ("Stylistic sets") und Ligaturen liegen direkt daneben.
+  Schneller Weg: in der Eigenschaftsleiste des Textwerkzeugs "Interaktives OpenType" einschalten. Unter dem
+  markierten Text erscheint dann ein Pfeil mit den verfügbaren Varianten.
+
+Inkscape
+  Geht. Der automatische Wechsel ist von Haus aus eingeschaltet.
+  Kontrolle: Text > Text und Schriftart > Reiter "Eigenschaften" > Ligaturen > "Kontextbezogene".
+  Formatsätze: im selben Reiter ganz unten unter "Typographische Eigenschaften", z. B.  "ss01" 1
+
+Affinity (auch Designer, Publisher und Photo)
+  Geht. Text markieren > Fenster > Text > Typografie. Dort unter den Alternativen die kontextbedingten
+  Varianten einschalten, falls sie nicht schon aktiv sind. Ligaturen und Formatsätze (ss01 usw.) stehen im
+  selben Bedienfeld. "Irrelevante Features ausblenden" zeigt nur, was die Schrift wirklich enthält.
+  Farbig: Falls die Farbe nicht erscheint, Licht deckungsgleich über Fläche legen.
+
+
+BESONDERHEITEN DER HEADLINE
+
+- Die Ziffern 0 1 2 9 im Original haben nur eine teilweise Kontur. Stehen sie neben einer ergänzten Ziffer
+  (z. B. 2027), wechselt calt sie automatisch auf eine durchgehende Kontur, damit die Zahl einheitlich aussieht.
+  Immer durchgehend: Formatsatz 10 (ss10).
+- I, K und T gab es nur ohne geschlossene Kontur. Standard ist die ergänzte Form, das Original liegt auf ss01.
+
+
+WAS IST ORIGINAL, WAS ERGÄNZT?
+
+Scannie Hand
+  Original, in Version 1.1 neu gefunden:   @  '  „  “  _  ®   (' gilt auch für ’ und ‘, “ auch für " und ”)
+  Ergänzt aus Originalstrichen:            ;  –  —  −  *  §  °  <  >  ‹ › « »  \  |  ·  …  ×  ©  ¹ ² ³  ‚  ẞ
+                                           é è ê ë á à â
+  Alles andere ist Original.
+
+Scannie Headline
+  Original:  A B D E F J L M N O P R S U V Z  ä i r u z  0 1 2 9   (I K T auf ss01)
+  Umlaute Ä Ö Ü ü: Originalbuchstabe plus die Originalpunkte des ä.
+  Ergänzt:   C G H I K Q T W X Y, übrige Kleinbuchstaben, 3 4 5 6 7 8, alle Satz- und Sonderzeichen.
+             Form aus derselben Handschrift, auf Markerbreite gebracht und mit Kontur versehen.
