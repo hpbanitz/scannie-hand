@@ -1,7 +1,9 @@
-/* Scannie Hand und Scannie Headline, © 2027 Hans-Peter Banitz, Lizenz: LIZENZ.txt */
+/* Scannie Hand, Headline, Kreis und Kritzel, © 2027 Hans-Peter Banitz, Lizenz: LIZENZ.txt */
 @font-face{font-family:"Scannie Hand";font-weight:300;font-style:normal;font-display:swap;src:url("ScannieHand-Zart.woff2") format("woff2")}
 @font-face{font-family:"Scannie Hand";font-weight:400;font-style:normal;font-display:swap;src:url("ScannieHand-Mager.woff2") format("woff2")}
 @font-face{font-family:"Scannie Hand";font-weight:700;font-style:normal;font-display:swap;src:url("ScannieHand-Halbfett.woff2") format("woff2")}
 @font-face{font-family:"Scannie Headline Licht";font-style:normal;font-display:swap;src:url("ScannieHeadline-Licht.woff2") format("woff2")}
 @font-face{font-family:"Scannie Headline Fläche";font-style:normal;font-display:swap;src:url("ScannieHeadline-Flaeche.woff2") format("woff2")}
 @font-face{font-family:"Scannie Headline Farbig";font-style:normal;font-display:swap;src:url("ScannieHeadline-Farbig.woff2") format("woff2")}
+@font-face{font-family:"Scannie Kreis";font-style:normal;font-display:swap;src:url("ScannieKreis-Regular.woff2") format("woff2")}
+@font-face{font-family:"Scannie Kritzel";font-style:normal;font-display:swap;src:url("ScannieKritzel-Regular.woff2") format("woff2")}

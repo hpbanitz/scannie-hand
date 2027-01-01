@@ -1,4 +1,4 @@
-SCANNIE HAND / SCANNIE HEADLINE  (OpenType, .otf)  Version 1.31
+SCANNIE HAND / HEADLINE / KREIS / KRITZEL  (OpenType, .otf)  Version 1.31
 
 Copyright © 2027 Hans-Peter Banitz. Kostenlos, aber nur für private Nutzung.
 Die Schriftdateien dürfen nicht verändert werden.
@@ -7,9 +7,11 @@ Die genauen Bedingungen stehen in LIZENZ.txt. https://scannies-handschrift.de
 Grundlage sind die 1200-dpi-Scans des Notizbuchs. Version 1.0 enthielt nur Originalzeichen.
 In Version 1.1 sind die fehlenden Zeichen ergänzt, ausschließlich aus Formen derselben Handschrift.
 Version 1.2 hat neue Schnittnamen, Version 1.3 den Lizenzhinweis und Webfonts (Ordner "Webfonts").
-Die Zeichen sind seit 1.1 unverändert.
+Die Zeichen von Hand und Headline sind seit 1.1 unverändert.
+Neu dazugekommen sind Scannie Kreis und Scannie Kritzel.
 Die reine Originalfassung liegt im Unterordner "Version 1.0 nur Originalzeichen". Sie heißt im Schriftmenü
-"Scannie Hand Original" und "Scannie Headline Original" und kann neben der vollständigen Fassung installiert sein.
+"Scannie Hand Original", "Scannie Headline Original" und "Scannie Kreis Original" und kann neben der
+vollständigen Fassung installiert sein. Auf GitHub heißt der Ordner "fonts/original".
 Wer schon eine ältere Version installiert hat: zuerst diese Schriften entfernen, dann Version 1.31 installieren.
 
 
@@ -27,6 +29,27 @@ Scannie Headline Licht    (bisher Kontur)  nur die Stiftkontur
 Scannie Headline Fläche   (wie bisher)     nur die Markerfläche, zum Unterlegen in eigener Farbe (gleiche Laufweite)
 Scannie Headline Farbig   (bisher Farbe)   Kontur und Fläche zusammen als Farbfont (COLR)
   Nicht jedes Programm zeigt Farbfonts farbig an. Dann Licht deckungsgleich über Fläche legen.
+
+Scannie Kreis     eingekreiste Buchstaben und Zahlen, ein Schnitt
+Scannie Kritzel   Zeichnungen, Pfeile und Kästchen, ein Schnitt
+
+
+SCANNIE KREIS
+
+- Buchstaben, Ziffern und einige Zeichen stehen auf den gewohnten Tasten, jeweils in einem Kreis.
+- Zwei Ziffern hintereinander werden zu einer Zahl in einem Kreis (10 bis 99). Ebenso die Größen
+  XS XL XXL 2XL 3XL 4XL. Das machen die Standardligaturen (liga). Wer einzelne Zeichen will, schaltet sie ab.
+- Der Unterstrich _ ist ein leerer Kreis.
+- calt wechselt nur, wenn sich ein Zeichen kurz hintereinander wiederholt. Alternativen: ss01 und ss02.
+- In "Scannie Kreis Original" erscheinen X, 2, 3 und 4 nur innerhalb der Größen, einzeln bleiben sie leer.
+- Alle Zeichen zeigt Scannie-Kreis-Belegung.pdf.
+
+
+SCANNIE KRITZEL
+
+- Die Zeichnungen liegen auf a bis z, Pfeile und Kästchen auf < > ^ _ ( ) - / + * # ! % = &
+- Welche Taste was zeichnet, steht in Scannie-Kritzel-Belegung.pdf.
+- Große Zeichnungen wie c, p und r haben dünne Striche und brauchen große Schriftgrade.
 
 
 ALTERNATIVZEICHEN: WAS DIE KÜRZEL BEDEUTEN
@@ -105,3 +128,10 @@ Scannie Headline
   Umlaute Ä Ö Ü ü: Originalbuchstabe plus die Originalpunkte des ä.
   Ergänzt:   C G H I K Q T W X Y, übrige Kleinbuchstaben, 3 4 5 6 7 8, alle Satz- und Sonderzeichen.
              Form aus derselben Handschrift, auf Markerbreite gebracht und mit Kontur versehen.
+
+Scannie Kreis
+  Original:  D E F G J L M Q S T  XS XL XXL 2XL 3XL 4XL  22
+  Ergänzt:   alles andere, zusammengesetzt aus Originalkreisen und Buchstaben von Scannie Hand Halbfett.
+
+Scannie Kritzel
+  Alles ist Original. Weggelassen sind nur Beschriftungen und Linien, die nicht zur Zeichnung gehören.
